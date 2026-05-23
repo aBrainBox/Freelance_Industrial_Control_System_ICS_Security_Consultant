@@ -32,10 +32,11 @@
     <nav class="nav-links">
       <a href="index.html" class="active">Home</a>
       <a href="home2.html">Home 2</a>
+      <a href="about.html">About</a>
       <a href="services.html">Services</a>
       <a href="threat-cases.html">Threat Cases</a>
-      <a href="about.html">About</a>
       <a href="blog.html">Blog</a>
+      <a href="pricing.html">Pricing</a>
       <a href="contact.html">Contact</a>
       <a href="dashboard.html" class="desktop-only">Dashboard</a>
     </nav>
@@ -55,10 +56,11 @@
     <nav class="nav-links">
       <a href="index.html" class="active">Home</a>
       <a href="home2.html">Home 2</a>
+      <a href="about.html">About</a>
       <a href="services.html">Services</a>
       <a href="threat-cases.html">Threat Cases</a>
-      <a href="about.html">About</a>
       <a href="blog.html">Blog</a>
+      <a href="pricing.html">Pricing</a>
       <a href="contact.html">Contact</a>
       <a href="dashboard.html">Dashboard</a>
       <a href="login.html" class="btn btn-primary" style="margin-top: 24px; width: 100%; text-align: center;">Login</a>
@@ -102,12 +104,12 @@
         <div class="status-dot mb-4" style="color: var(--color-accent); border-color: var(--color-accent);">● SYSTEMS
           OPERATIONAL</div>
 
-        <h1 class="section-title hero-heading" style="text-shadow: 0 2px 12px rgba(0,0,0,0.5);">
+        <h1 class="section-title hero-heading" style="color: #ffffff; text-shadow: 0 2px 12px rgba(0,0,0,0.5);">
           Securing Industrial Control Systems.<br>
           <span class="typewriter-target" style="color: var(--color-accent); font-family: var(--font-display);"></span>
         </h1>
 
-        <p class="section-subtitle mb-4 hero-subtitle" style="text-shadow: 0 1px 8px rgba(0,0,0,0.4);">
+        <p class="section-subtitle mb-4 hero-subtitle" style="color: #ffffff; text-shadow: 0 1px 8px rgba(0,0,0,0.4);">
           Forging defenses for the machines that run the world. OT Security. Forged. Not Patched.
         </p>
 
@@ -149,20 +151,27 @@
     </section>
 
     <style>
-      /* Light mode — darker text for contrast against lighter overlay */
+      /* Unified high-contrast styling for the hero section to ensure excellent legibility */
       .hero-heading {
-        color: #0a0a0a;
-        text-shadow: 0 2px 12px rgba(255, 255, 255, 0.3);
+        color: #ffffff;
+        text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55);
       }
 
       .hero-subtitle {
-        color: #1a1a1a;
-        text-shadow: 0 1px 8px rgba(255, 255, 255, 0.2);
+        color: rgba(255, 255, 255, 0.95);
+        text-shadow: 0 1px 8px rgba(0, 0, 0, 0.45);
       }
 
       .hero-outline-btn {
-        border-color: rgba(0, 0, 0, 0.5);
-        color: #0a0a0a;
+        border-color: rgba(255, 255, 255, 0.45);
+        color: #ffffff;
+      }
+
+      .hero-outline-btn:hover {
+        background-color: rgba(255, 255, 255, 0.15) !important;
+        border-color: #ffffff !important;
+        color: #ffffff !important;
+        box-shadow: 0 0 12px rgba(255, 255, 255, 0.2);
       }
 
       .hero-light-overlay {
@@ -173,7 +182,7 @@
         display: none;
       }
 
-      /* Dark mode — bright white text for contrast against deeper dark overlay */
+      /* Dark mode overrides for consistency and deep contrast overlay */
       [data-theme="dark"] .hero-heading,
       .dark .hero-heading,
       body.dark-mode .hero-heading {
@@ -486,6 +495,7 @@
           <li><a href="threat-cases.html">Threat Cases</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="blog.html">Blog</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
           <li><a href="contact.html">Contact</a></li>
           <li><a href="dashboard.html">Dashboard</a></li>
         </ul>

@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=Share+Tech+Mono&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Share+Tech+Mono&display=swap');
 
 :root {
   --color-bg: #FFFFFF;
@@ -56,8 +56,12 @@ body {
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading);
   text-transform: uppercase;
-  font-weight: 700;
+  font-weight: 500;
   line-height: 1.2;
+}
+
+p, .section-subtitle, .card-text, .timeline-text, .step-text, .faq-answer {
+  font-weight: 500;
 }
 
 .display-font {
@@ -104,11 +108,12 @@ section > .section-header {
   justify-content: center;
   padding: 10px 24px;
   border-radius: var(--border-radius);
-  font-weight: 600;
+  font-weight: 500;
   font-family: var(--font-display);
   cursor: pointer;
   transition: all 0.2s ease;
   gap: 8px;
+  border: 1px solid transparent;
 }
 .btn:hover {
   transform: translateY(-2px);
@@ -122,6 +127,7 @@ section > .section-header {
 .btn-primary {
   background-color: var(--color-accent);
   color: #000;
+  border-color: var(--color-accent);
 }
 .btn-primary:hover {
   background-color: #00e68a;
@@ -129,7 +135,7 @@ section > .section-header {
 
 .btn-outline {
   background-color: transparent;
-  border-color: var(--color-accent);
+  border: 1px solid var(--color-accent);
   color: var(--color-accent);
 }
 .btn-outline:hover {
@@ -143,6 +149,35 @@ section > .section-header {
 
 [data-theme="dark"] .btn-primary:hover {
   background-color: #00ff99;
+}
+
+/* Threat Case Filter Tabs */
+#filter-bar .btn {
+  font-size: 1.15rem; /* Increased font size for better visibility and readability */
+  padding: 8px 20px;  /* Premium tab style padding */
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+#filter-bar .btn-outline {
+  border: 1px solid var(--color-border); /* Very light, subtle border instead of black/accent */
+  color: var(--color-muted);             /* Subtle text color for inactive state */
+}
+
+#filter-bar .btn-outline:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+  background-color: rgba(0, 204, 122, 0.08);
+}
+
+[data-theme="dark"] #filter-bar .btn-outline {
+  border-color: var(--color-border);
+  color: var(--color-muted);
+}
+
+[data-theme="dark"] #filter-bar .btn-outline:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+  background-color: rgba(0, 204, 122, 0.15);
 }
 
 /* Navbar */
@@ -166,7 +201,7 @@ section > .section-header {
 .navbar-logo {
   font-family: var(--font-display);
   font-size: 1.5rem;
-  font-weight: 700;
+  font-weight: 500;
   display: flex;
   align-items: center;
 }
@@ -370,7 +405,7 @@ section > .section-header {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-family: var(--font-display);
+  font-family: var(--font-body);
   font-size: 0.9rem;
   color: var(--color-accent);
 }
@@ -483,7 +518,7 @@ html[dir="rtl"] .footer-col ul li a:hover {
 .form-label {
   display: block;
   margin-bottom: 8px;
-  font-family: var(--font-display);
+  font-family: var(--font-body);
   font-size: 0.9rem;
 }
 .form-control {
@@ -598,8 +633,8 @@ html[dir="rtl"] .footer-col ul li a:hover {
   display: inline-block;
   padding: 4px 10px;
   font-size: 0.75rem;
-  font-weight: 600;
-  font-family: var(--font-display);
+  font-weight: 500;
+  font-family: var(--font-body);
   border-radius: 2px;
   text-transform: uppercase;
   letter-spacing: 1px;
@@ -629,7 +664,7 @@ html[dir="rtl"] .footer-col ul li a:hover {
   background-color: var(--color-accent);
   color: #000;
   border: 1px solid var(--color-accent);
-  font-weight: 600;
+  font-weight: 500;
 }
 
 [data-theme="dark"] .badge-success { background-color: rgba(0, 204, 122, 0.25); }
@@ -707,7 +742,7 @@ html[dir="rtl"] .footer-col ul li a:hover {
   padding: 16px 20px;
 }
 .badge-label {
-  font-family: var(--font-display);
+  font-family: var(--font-body);
   color: var(--color-accent);
   font-size: 0.75rem;
   letter-spacing: 2px;
@@ -784,7 +819,7 @@ html[dir="rtl"] .footer-col ul li a:hover {
 }
 .timeline-date {
   flex: 0 0 100px;
-  font-family: var(--font-display);
+  font-family: var(--font-body);
   color: var(--color-accent);
   font-size: 0.9rem;
   padding-top: 4px;
@@ -841,8 +876,8 @@ html[dir="rtl"] .footer-col ul li a:hover {
 }
 .faq-question {
   padding: 20px 24px;
-  font-family: var(--font-display);
-  font-weight: 600;
+  font-family: var(--font-body);
+  font-weight: 500;
   cursor: pointer;
   list-style: none;
   display: flex;
@@ -856,7 +891,7 @@ html[dir="rtl"] .footer-col ul li a:hover {
 }
 .faq-question::after {
   content: "+";
-  font-family: var(--font-display);
+  font-family: var(--font-body);
   color: var(--color-accent);
   font-size: 1.2rem;
   transition: transform 0.3s ease;
@@ -917,14 +952,14 @@ details[open] .faq-question::after {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: var(--font-display);
+  font-family: var(--font-heading);
   font-size: 1.1rem;
-  font-weight: 700;
+  font-weight: 500;
   flex-shrink: 0;
   clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 0 100%);
 }
 .step-label {
-  font-family: var(--font-display);
+  font-family: var(--font-body);
   color: var(--color-accent);
   font-size: 0.75rem;
   letter-spacing: 2px;
@@ -933,7 +968,7 @@ details[open] .faq-question::after {
 .step-title {
   font-size: 1.3rem;
   margin-bottom: 10px;
-  font-family: var(--font-display);
+  font-family: var(--font-body);
 }
 .step-text {
   font-size: 0.9rem;
@@ -970,3 +1005,96 @@ details[open] .faq-question::after {
     font-size: 0.9rem;
   }
 }
+
+/* Services Page Custom Grid Layout */
+#services-grid .card-grid {
+  display: grid;
+  grid-template-columns: 1fr; /* Default: 1 column for 360px and smaller mobile views */
+  gap: 24px;
+}
+
+@media (min-width: 768px) {
+  #services-grid .card-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns for 768px view */
+  }
+}
+
+@media (min-width: 1024px) {
+  #services-grid .card-grid {
+    grid-template-columns: repeat(3, 1fr); /* 3 columns for 1024px view */
+  }
+}
+
+@media (min-width: 1440px) {
+  #services-grid .card-grid {
+    grid-template-columns: repeat(4, 1fr); /* 4 columns (4x2 layout) for 1440px view */
+  }
+}
+
+/* Custom highly visible scrollbar for detailed matrix table container */
+.table-container {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch; /* Smooth scrolling on iOS */
+  padding-bottom: 8px; /* Breathing room above scrollbar */
+  scrollbar-width: auto; /* Firefox - force auto instead of thin */
+  scrollbar-color: var(--color-accent) var(--color-surface); /* Firefox: green thumb, gray track */
+}
+
+/* Chrome, Safari, and Edge custom scrollbar styles */
+.table-container::-webkit-scrollbar {
+  height: 10px; /* Thicker for excellent visibility */
+  display: block !important; /* Force browser to display scrollbar */
+}
+
+.table-container::-webkit-scrollbar-track {
+  background-color: var(--color-surface);
+  border-radius: 6px;
+  border: 1px solid var(--color-border);
+}
+
+.table-container::-webkit-scrollbar-thumb {
+  background-color: var(--color-accent);
+  border-radius: 6px;
+  border: 2px solid var(--color-surface); /* padding border */
+}
+
+.table-container::-webkit-scrollbar-thumb:hover {
+  background-color: #00ff99; /* brighter green on hover */
+}
+
+/* Pricing Grid Responsive Layout */
+.pricing-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr; /* Default: 1 column (1by1) for mobile/360px */
+  gap: 32px;
+}
+
+@media (min-width: 768px) {
+  .pricing-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns (2x1) for 768px view */
+  }
+  .pricing-grid > :nth-child(3) {
+    grid-column: span 2;
+    justify-self: center;
+    width: 100%;
+    max-width: calc(50% - 16px); /* Centers and matches width of first two cards (16px is half the 32px gap) */
+  }
+}
+
+@media (min-width: 1024px) {
+  .pricing-grid {
+    grid-template-columns: repeat(3, 1fr); /* 3 columns (3x1) for 1024px view */
+  }
+  .pricing-grid > :nth-child(3) {
+    grid-column: auto;
+    max-width: 100%;
+    justify-self: auto;
+  }
+}
+
+
+

@@ -169,7 +169,7 @@ body {
   box-shadow: 0 4px 12px rgba(0,0,0,0.05);
 }
 .stat-label {
-  font-family: var(--font-display);
+  font-family: var(--font-body);
   font-size: 0.75rem;
   color: var(--color-muted);
   text-transform: uppercase;
@@ -249,9 +249,9 @@ html[dir="rtl"] .data-table th, html[dir="rtl"] .data-table td { text-align: rig
   padding: 6px 12px;
   border-radius: var(--border-radius);
   font-size: 0.75rem;
-  font-weight: 600;
+  font-weight: 500;
   display: inline-block;
-  font-family: var(--font-display);
+  font-family: var(--font-body);
   text-transform: uppercase;
   transition: all 0.2s ease;
   cursor: pointer;
@@ -289,14 +289,14 @@ html[dir="rtl"] .data-table th, html[dir="rtl"] .data-table td { text-align: rig
   border-color: var(--color-accent);
 }
 .kpi-label {
-  font-family: var(--font-display);
+  font-family: var(--font-body);
   font-size: 0.75rem;
   color: var(--color-muted);
   text-transform: uppercase;
   margin-bottom: 8px;
 }
 .kpi-value {
-  font-family: var(--font-display);
+  font-family: var(--font-body);
   font-size: 1.5rem;
   color: var(--color-text);
   font-weight: bold;
